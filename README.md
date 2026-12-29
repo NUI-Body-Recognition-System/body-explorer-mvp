@@ -5,6 +5,11 @@ parts of their own body by touching them. The game says *"Touch your nose!"* out
 loud, the child touches it in front of the camera, and on-device computer vision
 confirms the touch. No controllers, no tapping a screen.
 
+**[Mohammed Al-Sanabani](https://github.com/mofasa7) · Idea Creator & Research Lead**
+
+I proposed the concept, led the research and contributed requirements and design
+decisions as part of the student team.
+
 Everything runs locally. No camera data ever leaves the device, and once loaded
 the game works fully offline.
 
